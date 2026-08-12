@@ -111,6 +111,20 @@
     border-color: rgba(124,58,237,.5);
   }
 
+  /* Auth inputs */
+  .c9-auth-input {
+    @apply w-full h-11 rounded-[10px] pl-10 pr-3 text-[12px] text-white outline-none transition-colors;
+    background: #0c1727;
+    border: 1px solid rgba(148,163,184,.14);
+  }
+  .c9-auth-input::placeholder {
+    color: #708198;
+  }
+  .c9-auth-input:focus {
+    border-color: rgba(124,58,237,.5);
+    background: #0d1a2e;
+  }
+
   /* Table */
   .c9-table {
     @apply w-full border-collapse;
